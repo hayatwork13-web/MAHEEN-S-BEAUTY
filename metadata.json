@@ -1,0 +1,6 @@
+{
+  "name": "Maheen's Beauty Parlor",
+  "description": "A premium luxury ladies beauty salon & bridal studio in Hyderabad, Pakistan, designed for WhatsApp inquiries, bridal makeover bookings, and beauty treatments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

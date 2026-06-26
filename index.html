@@ -1,0 +1,1414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maheen's Beauty Parlor | Premium Ladies Luxury Salon & Bridal Studio</title>
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (via official modern Play CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primaryBg: '#FFF8FB',
+              secondaryBg: '#FDEEF4',
+              accentPink: '#E76D97',
+              roseGold: '#C88A9A',
+              charcoal: '#2C2C2C',
+              mutedText: '#6F6F6F',
+              cardBg: '#FFFFFF',
+              borderPink: '#F2DCE5',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            backgroundImage: {
+              'luxury-gradient': 'linear-gradient(135deg, #E76D97 0%, #C88A9A 100%)',
+              'luxury-hover': 'linear-gradient(135deg, #C88A9A 0%, #E76D97 100%)',
+              'soft-pink-gradient': 'linear-gradient(180deg, #FFF8FB 0%, #FDEEF4 100%)',
+              'rose-gold-gradient': 'linear-gradient(135deg, #FDEEF4 0%, #FFF8FB 100%)',
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="bg-primaryBg text-charcoal font-sans overflow-x-hidden">
+
+    <!-- 1. Floating WhatsApp Button -->
+    <a href="https://wa.me/923332586077?text=Hello%20Maheen's%20Beauty%20Parlor,%20I%20would%20like%20to%20book%20an%20appointment." 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="whatsapp-float" 
+       id="floating-whatsapp"
+       aria-label="Contact Maheen's Beauty Parlor on WhatsApp">
+      <i data-lucide="message-circle" class="w-8 h-8"></i>
+    </a>
+
+    <!-- 2. Announcement bar -->
+    <div class="bg-luxury-gradient text-white text-xs py-2 px-4 text-center tracking-wider uppercase font-semibold relative z-50">
+      ✨ Pakistan's Elite Bridal Studio &amp; Premium Skincare Salon • Latifabad, Hyderabad • Book via WhatsApp: +92 333 2586077
+    </div>
+
+    <!-- 3. Header / Sticky Navigation -->
+    <header class="sticky top-0 z-40 glass-header transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center" id="navbar-container">
+        <!-- Logo -->
+        <a href="#hero" class="flex flex-col items-start select-none" id="nav-logo">
+          <span class="font-luxury-serif text-2xl sm:text-3xl font-bold tracking-tight text-charcoal flex items-center gap-1">
+            Maheen's
+          </span>
+          <span class="text-[9px] sm:text-[10px] tracking-[0.25em] text-accentPink font-bold uppercase -mt-1">
+            BEAUTY PARLOR &amp; BRIDAL STUDIO
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-8" id="desktop-nav">
+          <a href="#hero" class="text-charcoal hover:text-accentPink font-medium text-sm tracking-wide transition-colors">Home</a>
+          <a href="#about" class="text-charcoal hover:text-accentPink font-medium text-sm tracking-wide transition-colors">About Us</a>
+          <a href="#services" class="text-charcoal hover:text-accentPink font-medium text-sm tracking-wide transition-colors">Treatments</a>
+          <a href="#planner" class="text-charcoal hover:text-accentPink font-medium text-sm tracking-wide transition-colors">Calculator</a>
+          <a href="#why-choose" class="text-charcoal hover:text-accentPink font-medium text-sm tracking-wide transition-colors">Why Choose Us</a>
+          <a href="#bridal-showcase" class="text-charcoal hover:text-accentPink font-medium text-sm tracking-wide transition-colors">Bridal Experience</a>
+          <a href="#reviews" class="text-charcoal hover:text-accentPink font-medium text-sm tracking-wide transition-colors">Reviews</a>
+          <a href="#contact" class="text-charcoal hover:text-accentPink font-medium text-sm tracking-wide transition-colors">Contact</a>
+        </nav>
+
+        <!-- CTA Header Button -->
+        <div class="hidden sm:flex items-center space-x-4">
+          <a href="#book-appointment" class="btn-gradient px-5 py-2.5 rounded-full text-white font-medium text-sm tracking-wide uppercase shadow-md flex items-center gap-1.5" id="header-cta-btn">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            Book Now
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="lg:hidden text-charcoal hover:text-accentPink focus:outline-none p-2" id="mobile-menu-btn" aria-label="Toggle mobile menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="hidden lg:hidden bg-primaryBg border-b border-borderPink py-4 px-6 space-y-4 shadow-lg" id="mobile-menu">
+        <a href="#hero" class="mobile-menu-link block text-charcoal hover:text-accentPink font-medium py-1">Home</a>
+        <a href="#about" class="mobile-menu-link block text-charcoal hover:text-accentPink font-medium py-1">About Us</a>
+        <a href="#services" class="mobile-menu-link block text-charcoal hover:text-accentPink font-medium py-1">Treatments</a>
+        <a href="#planner" class="mobile-menu-link block text-charcoal hover:text-accentPink font-medium py-1">Personalized Planner</a>
+        <a href="#why-choose" class="mobile-menu-link block text-charcoal hover:text-accentPink font-medium py-1">Why Choose Us</a>
+        <a href="#bridal-showcase" class="mobile-menu-link block text-charcoal hover:text-accentPink font-medium py-1">Bridal Experience</a>
+        <a href="#reviews" class="mobile-menu-link block text-charcoal hover:text-accentPink font-medium py-1">Reviews</a>
+        <a href="#contact" class="mobile-menu-link block text-charcoal hover:text-accentPink font-medium py-1">Contact Us</a>
+        <div class="pt-2 border-t border-borderPink">
+          <a href="#book-appointment" class="mobile-menu-link btn-gradient w-full text-center block py-3 rounded-xl text-white font-bold uppercase tracking-wider text-sm shadow-md">
+            Book Appointment
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 4. Hero Section -->
+    <section id="hero" class="relative pt-12 pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden bg-soft-pink-gradient min-h-[90vh] flex items-center">
+      <!-- Background Luxury Glow Blobs -->
+      <div class="luxury-glow-1 top-10 left-[-100px] pulsing-glow"></div>
+      <div class="luxury-glow-2 bottom-10 right-[-100px] pulsing-glow"></div>
+      
+      <div class="max-w-7xl mx-auto w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+        <!-- Hero Left Info -->
+        <div class="lg:col-span-7 flex flex-col justify-center space-y-8 text-left reveal" id="hero-info-panel">
+          <div class="inline-flex items-center gap-2 bg-white/75 backdrop-blur-md px-4 py-1.5 rounded-full border border-borderPink self-start shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-accentPink animate-ping"></span>
+            <span class="text-[11px] uppercase font-semibold tracking-wider text-roseGold">Exclusive Ladies &amp; Bridal Oasis</span>
+          </div>
+
+          <h1 class="font-luxury-serif text-4xl sm:text-5xl md:text-6xl font-extrabold text-charcoal leading-tight" id="hero-title">
+            Luxury Beauty &amp; <br />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-accentPink to-roseGold">Bridal Experience</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-mutedText leading-relaxed max-w-2xl" id="hero-subheading">
+            Experience premium bridal makeup, luxury beauty treatments, elegant hair styling, advanced skincare, and personalized beauty services designed to make every special occasion unforgettable. Our salon features world-class beauticians and bridal specialists in Hyderabad.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-2" id="hero-ctas">
+            <a href="#book-appointment" class="btn-gradient px-8 py-4 rounded-xl text-white font-bold tracking-wider uppercase text-sm shadow-lg text-center flex items-center justify-center gap-2">
+              <i data-lucide="calendar-check" class="w-5 h-5"></i>
+              Book Appointment
+            </a>
+            <a href="https://wa.me/923332586077?text=Hello%20Maheen's%20Beauty%20Parlor,%20I%20would%20like%20to%20book%20an%20appointment." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-outline px-8 py-4 rounded-xl font-bold tracking-wider uppercase text-sm text-center flex items-center justify-center gap-2 bg-white">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              Chat On WhatsApp
+            </a>
+          </div>
+
+          <!-- Hero Statistics -->
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 border-t border-borderPink/60" id="hero-stats-grid">
+            <div class="flex flex-col">
+              <span class="text-2xl sm:text-3xl font-bold text-accentPink font-luxury-serif">500+</span>
+              <span class="text-xs text-mutedText mt-1 font-semibold tracking-wide uppercase">Brides Perfected</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-2xl sm:text-3xl font-bold text-accentPink font-luxury-serif">50+</span>
+              <span class="text-xs text-mutedText mt-1 font-semibold tracking-wide uppercase">Treatments Available</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-2xl sm:text-3xl font-bold text-accentPink font-luxury-serif">1-on-1</span>
+              <span class="text-xs text-mutedText mt-1 font-semibold tracking-wide uppercase">VIP Consultation</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-2xl sm:text-3xl font-bold text-accentPink font-luxury-serif">15+ Yrs</span>
+              <span class="text-xs text-mutedText mt-1 font-semibold tracking-wide uppercase">Expert Artists</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Display (Visual Showcase Cards - NO IMAGES USED) -->
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-6 reveal delay-200" id="hero-visual-grid">
+          
+          <!-- Bridal Excellence Card -->
+          <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between h-[230px] border-l-4 border-l-accentPink relative overflow-hidden bg-white">
+            <div class="absolute -right-8 -top-8 w-24 h-24 bg-secondaryBg rounded-full opacity-60"></div>
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-accentPink mb-4">
+                <i data-lucide="sparkles" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-luxury-serif text-lg font-bold text-charcoal">Bridal Excellence</h3>
+              <p class="text-xs text-mutedText mt-2 leading-relaxed">
+                Flawless, photo-ready HD makeup styled with premium products for your most unforgettable day.
+              </p>
+            </div>
+            <div class="flex items-center gap-1.5 text-xs font-bold text-accentPink uppercase tracking-wider mt-2">
+              Signature Service <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </div>
+          </div>
+
+          <!-- Luxury Beauty Card -->
+          <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between h-[230px] border-l-4 border-l-roseGold relative overflow-hidden bg-white">
+            <div class="absolute -right-8 -top-8 w-24 h-24 bg-secondaryBg rounded-full opacity-60"></div>
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-roseGold mb-4">
+                <i data-lucide="crown" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-luxury-serif text-lg font-bold text-charcoal">Luxury Skincare</h3>
+              <p class="text-xs text-mutedText mt-2 leading-relaxed">
+                Advanced revitalizing facials, botanical formulas, and deep-pore clinical cleansing treatments.
+              </p>
+            </div>
+            <div class="flex items-center gap-1.5 text-xs font-bold text-roseGold uppercase tracking-wider mt-2">
+              Lounge Special <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </div>
+          </div>
+
+          <!-- Premium Hair Studio Card -->
+          <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between h-[230px] border-l-4 border-l-roseGold relative overflow-hidden bg-white">
+            <div class="absolute -right-8 -top-8 w-24 h-24 bg-secondaryBg rounded-full opacity-60"></div>
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-roseGold mb-4">
+                <i data-lucide="scissors" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-luxury-serif text-lg font-bold text-charcoal">Hair Artistry</h3>
+              <p class="text-xs text-mutedText mt-2 leading-relaxed">
+                Premium hair transformation, advanced keratin therapies, global highlights, and elite coloring.
+              </p>
+            </div>
+            <div class="flex items-center gap-1.5 text-xs font-bold text-roseGold uppercase tracking-wider mt-2">
+              Master Stylists <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </div>
+          </div>
+
+          <!-- Client Satisfaction Card -->
+          <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between h-[230px] border-l-4 border-l-accentPink relative overflow-hidden bg-white">
+            <div class="absolute -right-8 -top-8 w-24 h-24 bg-secondaryBg rounded-full opacity-60"></div>
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-accentPink mb-3">
+                <i data-lucide="heart" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-luxury-serif text-lg font-bold text-charcoal">Elite Experience</h3>
+              <p class="text-xs text-mutedText mt-2 leading-relaxed">
+                Personalized 1-on-1 consultations inside our private, highly hygienic VIP styling chambers.
+              </p>
+            </div>
+            <div class="flex items-center gap-1.5 text-xs font-bold text-accentPink uppercase tracking-wider mt-2">
+              100% Satisfaction <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Section Decorative Divider -->
+      <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-primaryBg to-transparent z-10 pointer-events-none"></div>
+    </section>
+
+    <!-- 5. About Us Section -->
+    <section id="about" class="py-24 px-4 sm:px-6 lg:px-8 relative bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+          <!-- Editorial Column Left (Aesthetics & Highlights - NO IMAGES) -->
+          <div class="lg:col-span-5 flex flex-col space-y-6 reveal" id="about-visuals">
+            <div class="bg-soft-pink-gradient border border-borderPink rounded-3xl p-8 sm:p-10 relative overflow-hidden shadow-sm">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-secondaryBg rounded-bl-full opacity-55"></div>
+              
+              <span class="text-xs font-bold tracking-widest text-accentPink uppercase block mb-3">Est. Latifabad</span>
+              <h2 class="font-luxury-serif text-3xl font-bold text-charcoal mb-4">Elite Beauty Standards</h2>
+              <p class="text-sm text-mutedText leading-relaxed mb-6">
+                Maheen’s Beauty Parlor is Hyderabad's premier destination for high-end ladies makeovers. We blend state-of-the-art beauty treatments with luxurious custom environments to deliver a sanctuary of beauty and serenity.
+              </p>
+
+              <!-- Luxury Accent Graphic representation -->
+              <div class="border-t border-borderPink/70 pt-6 space-y-4">
+                <div class="flex items-start gap-3">
+                  <div class="w-8 h-8 rounded-full bg-secondaryBg flex items-center justify-center text-accentPink shrink-0">
+                    <i data-lucide="check" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-sm font-bold text-charcoal">Unparalleled Hygiene</h4>
+                    <p class="text-xs text-mutedText">Sterilized equipment and sanitized high-end studio private chambers.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="w-8 h-8 rounded-full bg-secondaryBg flex items-center justify-center text-roseGold shrink-0">
+                    <i data-lucide="check" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-sm font-bold text-charcoal">Global Premium Brands</h4>
+                    <p class="text-xs text-mutedText">Exclusively utilizing world-class cosmetics and premium clinical skincare.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Column Right (Core Content) -->
+          <div class="lg:col-span-7 flex flex-col space-y-8 reveal delay-200" id="about-content">
+            <div class="space-y-3">
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-accentPink">Our Philosophy</span>
+              <h3 class="font-luxury-serif text-3xl sm:text-4xl font-bold text-charcoal leading-tight">
+                Crafting Your Pure Luxury Identity
+              </h3>
+              <div class="h-1 w-20 bg-accentPink rounded-full mt-4"></div>
+            </div>
+
+            <p class="text-mutedText leading-relaxed">
+              For over a decade, we have been dedicated to enhancing the natural beauty of women with high-end, meticulously executed makeovers. Founded by senior styling icon Maheen, our parlor has grown into Latifabad’s ultimate luxury ladies studio. We recognize that makeup and hair styling are deeply personal arts; hence, our approach starts with private 1-on-1 skin and hair diagnostics to tailor treatments that align flawlessly with your natural features and wishes.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6" id="about-features-grid">
+              
+              <div class="flex gap-4">
+                <div class="w-12 h-12 rounded-xl bg-primaryBg border border-borderPink flex items-center justify-center text-accentPink shrink-0">
+                  <i data-lucide="users-round" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="text-base font-bold text-charcoal">Professional Beauticians</h4>
+                  <p class="text-xs text-mutedText mt-1">Handpicked senior artists trained in international cosmetic and styling techniques.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="w-12 h-12 rounded-xl bg-primaryBg border border-borderPink flex items-center justify-center text-accentPink shrink-0">
+                  <i data-lucide="award" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="text-base font-bold text-charcoal">Bridal Specialists</h4>
+                  <p class="text-xs text-mutedText mt-1">Specialists in high-definition bridal styling, flawless airbrushing, and jewelry setting.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="w-12 h-12 rounded-xl bg-primaryBg border border-borderPink flex items-center justify-center text-accentPink shrink-0">
+                  <i data-lucide="gem" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="text-base font-bold text-charcoal">Premium Products</h4>
+                  <p class="text-xs text-mutedText mt-1">Authentic, premium ingredients and elite cosmetic imports for long-lasting perfection.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="w-12 h-12 rounded-xl bg-primaryBg border border-borderPink flex items-center justify-center text-accentPink shrink-0">
+                  <i data-lucide="smile" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="text-base font-bold text-charcoal">Luxury Experience</h4>
+                  <p class="text-xs text-mutedText mt-1">Complimentary refreshments, soothing music, and elite pampering in every session.</p>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="bg-secondaryBg/40 border border-borderPink/50 p-6 rounded-2xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+              <div>
+                <h4 class="text-sm font-bold text-charcoal">Have a special occasion coming up?</h4>
+                <p class="text-xs text-mutedText mt-1">Consult with Maheen today to design your dream event look.</p>
+              </div>
+              <a href="https://wa.me/923332586077?text=Hello%20Maheen's%20Beauty%20Parlor,%20I%20would%20like%20to%20book%20a%20VIP%20consultation." 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="btn-gradient px-5 py-3 rounded-lg text-white font-semibold text-xs uppercase tracking-wide">
+                VIP Consultation
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Premium Services Section -->
+    <section id="services" class="py-24 px-4 sm:px-6 lg:px-8 relative bg-primaryBg">
+      <div class="max-w-7xl mx-auto">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-accentPink">Our Signature Collection</span>
+          <h2 class="font-luxury-serif text-3xl sm:text-4xl md:text-5xl font-bold text-charcoal mt-2">
+            Premium Beauty &amp; Grooming Treatments
+          </h2>
+          <div class="h-1 w-24 bg-accentPink mx-auto mt-4 rounded-full"></div>
+          <p class="text-sm sm:text-base text-mutedText mt-4 leading-relaxed">
+            Every service is executed with unparalleled precision by our elite certified stylists, utilizing premium specialized ingredients for timeless beauty results.
+          </p>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="services-grid">
+          
+          <!-- Service Card: Bridal Makeup -->
+          <div class="luxury-card rounded-3xl p-8 bg-white relative overflow-hidden flex flex-col justify-between h-full group" id="service-bridal">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-secondaryBg rounded-bl-full opacity-40 transition-transform duration-500 group-hover:scale-110"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+                <i data-lucide="sparkles" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal">Bridal Makeup</h3>
+              <p class="text-sm text-mutedText mt-3 leading-relaxed">
+                Exquisite full bridal makeup incorporating premium cosmetics, structural contouring, jewelry setting, hair draping, and customized lashes for your special day.
+              </p>
+              <ul class="mt-4 space-y-2 text-xs text-charcoal font-medium">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Traditional Makeup</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Dupatta &amp; Jewelry Setting</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> High-End Premium Cosmetics</li>
+              </ul>
+            </div>
+            <div class="pt-8 mt-6 border-t border-borderPink/50 flex items-center justify-between">
+              <span class="text-lg font-bold text-accentPink">Rs. 35,000</span>
+              <a href="#planner" class="text-xs font-bold uppercase tracking-wider text-roseGold hover:text-accentPink flex items-center gap-1">
+                Customize <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card: HD Bridal Makeup -->
+          <div class="luxury-card rounded-3xl p-8 bg-white relative overflow-hidden flex flex-col justify-between h-full group" id="service-hd-bridal">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-secondaryBg rounded-bl-full opacity-40 transition-transform duration-500 group-hover:scale-110"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+                <i data-lucide="camera" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal">HD Bridal Makeup</h3>
+              <p class="text-sm text-mutedText mt-3 leading-relaxed">
+                Flawless high-definition makeup engineered to look completely pristine under high-resolution studio cameras, dramatic photography, and premium events lighting.
+              </p>
+              <ul class="mt-4 space-y-2 text-xs text-charcoal font-medium">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Ultra-HD Photo Ready Base</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Advanced Airbrush Details</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Full Lash &amp; Contour Enhancements</li>
+              </ul>
+            </div>
+            <div class="pt-8 mt-6 border-t border-borderPink/50 flex items-center justify-between">
+              <span class="text-lg font-bold text-accentPink">Rs. 45,000</span>
+              <a href="#planner" class="text-xs font-bold uppercase tracking-wider text-roseGold hover:text-accentPink flex items-center gap-1">
+                Customize <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card: Party Makeup -->
+          <div class="luxury-card rounded-3xl p-8 bg-white relative overflow-hidden flex flex-col justify-between h-full group" id="service-party-makeup">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-secondaryBg rounded-bl-full opacity-40 transition-transform duration-500 group-hover:scale-110"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+                <i data-lucide="smile" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal">Party Makeup</h3>
+              <p class="text-sm text-mutedText mt-3 leading-relaxed">
+                Stunning, customized glamour or sophisticated minimal aesthetics for weddings, parties, and family occasions. Designed to last throughout the night.
+              </p>
+              <ul class="mt-4 space-y-2 text-xs text-charcoal font-medium">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Custom Eye &amp; Face Glamour</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Hairstyling or Blowdry included</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Customized skin glow touch-up</li>
+              </ul>
+            </div>
+            <div class="pt-8 mt-6 border-t border-borderPink/50 flex items-center justify-between">
+              <span class="text-lg font-bold text-accentPink">Rs. 8,000</span>
+              <a href="#planner" class="text-xs font-bold uppercase tracking-wider text-roseGold hover:text-accentPink flex items-center gap-1">
+                Customize <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card: Hair Styling -->
+          <div class="luxury-card rounded-3xl p-8 bg-white relative overflow-hidden flex flex-col justify-between h-full group" id="service-hair-styling">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-secondaryBg rounded-bl-full opacity-40 transition-transform duration-500 group-hover:scale-110"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+                <i data-lucide="scissors" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal">Hair Styling &amp; Cuts</h3>
+              <p class="text-sm text-mutedText mt-3 leading-relaxed">
+                Precision luxury haircuts, elegant high-fashion updos, bouncy blowouts, braids, and customized structural settings for dinners and ceremonies.
+              </p>
+              <ul class="mt-4 space-y-2 text-xs text-charcoal font-medium">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Senior Haircut &amp; Styling</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Premium Updos &amp; Curls</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> High-End Protective Sprays</li>
+              </ul>
+            </div>
+            <div class="pt-8 mt-6 border-t border-borderPink/50 flex items-center justify-between">
+              <span class="text-lg font-bold text-accentPink">Rs. 4,000</span>
+              <a href="#planner" class="text-xs font-bold uppercase tracking-wider text-roseGold hover:text-accentPink flex items-center gap-1">
+                Customize <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card: Hair Coloring -->
+          <div class="luxury-card rounded-3xl p-8 bg-white relative overflow-hidden flex flex-col justify-between h-full group" id="service-hair-coloring">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-secondaryBg rounded-bl-full opacity-40 transition-transform duration-500 group-hover:scale-110"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+                <i data-lucide="palette" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal">Hair Coloring</h3>
+              <p class="text-sm text-mutedText mt-3 leading-relaxed">
+                Elite global hair coloring, customized blonde highlights, handpainted balayage, ombre, and nourishing ammonia-free root touch-ups.
+              </p>
+              <ul class="mt-4 space-y-2 text-xs text-charcoal font-medium">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Hand-Painted Balayage / Highlights</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Ammonia-Free Global Coloring</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Color-Lock Nourishing Therapy</li>
+              </ul>
+            </div>
+            <div class="pt-8 mt-6 border-t border-borderPink/50 flex items-center justify-between">
+              <span class="text-lg font-bold text-accentPink">Rs. 15,000</span>
+              <a href="#planner" class="text-xs font-bold uppercase tracking-wider text-roseGold hover:text-accentPink flex items-center gap-1">
+                Customize <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card: Keratin Treatment -->
+          <div class="luxury-card rounded-3xl p-8 bg-white relative overflow-hidden flex flex-col justify-between h-full group" id="service-keratin">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-secondaryBg rounded-bl-full opacity-40 transition-transform duration-500 group-hover:scale-110"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+                <i data-lucide="droplet" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal">Keratin Treatment</h3>
+              <p class="text-sm text-mutedText mt-3 leading-relaxed">
+                Premium protein infusion therapy to eliminate frizz, seal cuticles, restore internal hair integrity, and deliver gorgeous, silky, straight hair.
+              </p>
+              <ul class="mt-4 space-y-2 text-xs text-charcoal font-medium">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Intensive Protein Smoothing</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Hair Rebuilding Sealant</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Up to 6 Months Frizz-Free Shine</li>
+              </ul>
+            </div>
+            <div class="pt-8 mt-6 border-t border-borderPink/50 flex items-center justify-between">
+              <span class="text-lg font-bold text-accentPink">Rs. 12,000</span>
+              <a href="#planner" class="text-xs font-bold uppercase tracking-wider text-roseGold hover:text-accentPink flex items-center gap-1">
+                Customize <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card: Luxury Facial -->
+          <div class="luxury-card rounded-3xl p-8 bg-white relative overflow-hidden flex flex-col justify-between h-full group" id="service-facial">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-secondaryBg rounded-bl-full opacity-40 transition-transform duration-500 group-hover:scale-110"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+                <i data-lucide="flower2" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal">Luxury Facial</h3>
+              <p class="text-sm text-mutedText mt-3 leading-relaxed">
+                Deep biological botanical facials including premium pore extractions, advanced herbal skin whitening, hydration masks, and anti-aging treatments.
+              </p>
+              <ul class="mt-4 space-y-2 text-xs text-charcoal font-medium">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Herbal Gold Whitening Mask</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Deep Cleansing Pore Extraction</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Nourishing Vitamin E massage</li>
+              </ul>
+            </div>
+            <div class="pt-8 mt-6 border-t border-borderPink/50 flex items-center justify-between">
+              <span class="text-lg font-bold text-accentPink">Rs. 6,000</span>
+              <a href="#planner" class="text-xs font-bold uppercase tracking-wider text-roseGold hover:text-accentPink flex items-center gap-1">
+                Customize <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card: Skin Perfection Program -->
+          <div class="luxury-card rounded-3xl p-8 bg-white relative overflow-hidden flex flex-col justify-between h-full group" id="service-skin-care">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-secondaryBg rounded-bl-full opacity-40 transition-transform duration-500 group-hover:scale-110"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+                <i data-lucide="shield-check" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal">Skin Care &amp; Cleanse</h3>
+              <p class="text-sm text-mutedText mt-3 leading-relaxed">
+                Advanced targeted skin therapies, hydrating micro-peeling, acne control formulas, and biological custom skin health balancing serums.
+              </p>
+              <ul class="mt-4 space-y-2 text-xs text-charcoal font-medium">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Deep Enzyme Exfoliation</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Custom Hydrating Skin Serums</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Premium Soothing Clay Therapy</li>
+              </ul>
+            </div>
+            <div class="pt-8 mt-6 border-t border-borderPink/50 flex items-center justify-between">
+              <span class="text-lg font-bold text-accentPink">Rs. 8,000</span>
+              <a href="#planner" class="text-xs font-bold uppercase tracking-wider text-roseGold hover:text-accentPink flex items-center gap-1">
+                Customize <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service Card: Luxe Manicure & Pedicure -->
+          <div class="luxury-card rounded-3xl p-8 bg-white relative overflow-hidden flex flex-col justify-between h-full group" id="service-mani-pedi">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-secondaryBg rounded-bl-full opacity-40 transition-transform duration-500 group-hover:scale-110"></div>
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+                <i data-lucide="sparkles" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal">Luxe Mani &amp; Pedi</h3>
+              <p class="text-sm text-mutedText mt-3 leading-relaxed">
+                Intensive herbal spa manicure and pedicure. Includes organic scrubs, hydrating reflexology massages, nail filing, cuticle care, and gel polishing.
+              </p>
+              <ul class="mt-4 space-y-2 text-xs text-charcoal font-medium">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Deluxe Botanical Scrub &amp; Massage</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> Deep Cuticle Hydration Care</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-accentPink"></i> High-End Protective Gel Finish</li>
+              </ul>
+            </div>
+            <div class="pt-8 mt-6 border-t border-borderPink/50 flex items-center justify-between">
+              <span class="text-lg font-bold text-accentPink">Rs. 5,000</span>
+              <a href="#planner" class="text-xs font-bold uppercase tracking-wider text-roseGold hover:text-accentPink flex items-center gap-1">
+                Customize <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Interactive Luxury Experience Planner (The custom calculator) -->
+    <section id="planner" class="py-24 px-4 sm:px-6 lg:px-8 relative bg-white">
+      <div class="luxury-glow-1 top-1/4 right-0 pulsing-glow"></div>
+      
+      <div class="max-w-5xl mx-auto relative z-10">
+        <!-- Planner Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-accentPink">Interactive Studio Planner</span>
+          <h2 class="font-luxury-serif text-3xl sm:text-4xl font-bold text-charcoal mt-2">
+            Build Your Own Premium Pampering Day
+          </h2>
+          <div class="h-1 w-20 bg-accentPink mx-auto mt-4 rounded-full"></div>
+          <p class="text-sm text-mutedText mt-4 leading-relaxed">
+            Select your desired high-end treatments from our luxury list. We will estimate your total and package everything into an easy booking inquiry to send straight to our team!
+          </p>
+        </div>
+
+        <!-- Planner Card -->
+        <div class="luxury-card rounded-3xl p-8 sm:p-12 border-t-8 border-t-accentPink bg-white shadow-xl reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Left Side: Interactive Selection Grid -->
+            <div class="lg:col-span-7 space-y-6">
+              <h3 class="font-luxury-serif text-xl font-bold text-charcoal border-b border-borderPink pb-3">
+                Select Luxury Treatments
+              </h3>
+              
+              <div class="space-y-3 max-h-[400px] overflow-y-auto pr-2" id="calc-selections-wrapper">
+                
+                <!-- Item 1: HD Bridal Makeup -->
+                <div class="service-item-toggle flex justify-between items-center p-4 border border-borderPink/70 rounded-2xl cursor-pointer bg-white">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="chk-hd-bridal" class="service-calc-checkbox w-5 h-5 rounded accent-accentPink" 
+                           data-name="HD Bridal Makeup Package" data-price="45000">
+                    <label for="chk-hd-bridal" class="font-semibold text-charcoal text-sm cursor-pointer block">HD Bridal Makeup</label>
+                  </div>
+                  <span class="text-sm font-bold text-accentPink">Rs. 45,000</span>
+                </div>
+
+                <!-- Item 2: Standard Bridal Makeup -->
+                <div class="service-item-toggle flex justify-between items-center p-4 border border-borderPink/70 rounded-2xl cursor-pointer bg-white">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="chk-bridal" class="service-calc-checkbox w-5 h-5 rounded accent-accentPink" 
+                           data-name="Signature Bridal Makeup" data-price="35000">
+                    <label for="chk-bridal" class="font-semibold text-charcoal text-sm cursor-pointer block">Signature Bridal Makeup</label>
+                  </div>
+                  <span class="text-sm font-bold text-accentPink">Rs. 35,000</span>
+                </div>
+
+                <!-- Item 3: Party Makeup -->
+                <div class="service-item-toggle flex justify-between items-center p-4 border border-borderPink/70 rounded-2xl cursor-pointer bg-white">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="chk-party" class="service-calc-checkbox w-5 h-5 rounded accent-accentPink" 
+                           data-name="Classic Party Makeup" data-price="8000">
+                    <label for="chk-party" class="font-semibold text-charcoal text-sm cursor-pointer block">Party Makeup</label>
+                  </div>
+                  <span class="text-sm font-bold text-accentPink">Rs. 8,000</span>
+                </div>
+
+                <!-- Item 4: Hair Coloring (Balayage) -->
+                <div class="service-item-toggle flex justify-between items-center p-4 border border-borderPink/70 rounded-2xl cursor-pointer bg-white">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="chk-color" class="service-calc-checkbox w-5 h-5 rounded accent-accentPink" 
+                           data-name="Elite Balayage &amp; Highlights" data-price="15000">
+                    <label for="chk-color" class="font-semibold text-charcoal text-sm cursor-pointer block">Balayage &amp; Coloring</label>
+                  </div>
+                  <span class="text-sm font-bold text-accentPink">Rs. 15,000</span>
+                </div>
+
+                <!-- Item 5: Keratin Treatment -->
+                <div class="service-item-toggle flex justify-between items-center p-4 border border-borderPink/70 rounded-2xl cursor-pointer bg-white">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="chk-keratin" class="service-calc-checkbox w-5 h-5 rounded accent-accentPink" 
+                           data-name="Premium Keratin Restore Treatment" data-price="12000">
+                    <label for="chk-keratin" class="font-semibold text-charcoal text-sm cursor-pointer block">Keratin Treatment</label>
+                  </div>
+                  <span class="text-sm font-bold text-accentPink">Rs. 12,000</span>
+                </div>
+
+                <!-- Item 6: Skin Perfection Program -->
+                <div class="service-item-toggle flex justify-between items-center p-4 border border-borderPink/70 rounded-2xl cursor-pointer bg-white">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="chk-skin" class="service-calc-checkbox w-5 h-5 rounded accent-accentPink" 
+                           data-name="Skin Perfection Program" data-price="8000">
+                    <label for="chk-skin" class="font-semibold text-charcoal text-sm cursor-pointer block">Skin Care &amp; Cleanse</label>
+                  </div>
+                  <span class="text-sm font-bold text-accentPink">Rs. 8,000</span>
+                </div>
+
+                <!-- Item 7: Luxury Facial -->
+                <div class="service-item-toggle flex justify-between items-center p-4 border border-borderPink/70 rounded-2xl cursor-pointer bg-white">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="chk-facial" class="service-calc-checkbox w-5 h-5 rounded accent-accentPink" 
+                           data-name="Luxury Whitening Gold Facial" data-price="6000">
+                    <label for="chk-facial" class="font-semibold text-charcoal text-sm cursor-pointer block">Luxury Gold Facial</label>
+                  </div>
+                  <span class="text-sm font-bold text-accentPink">Rs. 6,000</span>
+                </div>
+
+                <!-- Item 8: Luxe Manicure & Pedicure -->
+                <div class="service-item-toggle flex justify-between items-center p-4 border border-borderPink/70 rounded-2xl cursor-pointer bg-white">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="chk-mani" class="service-calc-checkbox w-5 h-5 rounded accent-accentPink" 
+                           data-name="Luxe Spa Manicure &amp; Pedicure" data-price="5000">
+                    <label for="chk-mani" class="font-semibold text-charcoal text-sm cursor-pointer block">Luxe Mani &amp; Pedi Spa</label>
+                  </div>
+                  <span class="text-sm font-bold text-accentPink">Rs. 5,000</span>
+                </div>
+
+                <!-- Item 9: Hair Styling Cut -->
+                <div class="service-item-toggle flex justify-between items-center p-4 border border-borderPink/70 rounded-2xl cursor-pointer bg-white">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" id="chk-cut" class="service-calc-checkbox w-5 h-5 rounded accent-accentPink" 
+                           data-name="Precision Cut &amp; High-Fashion Style" data-price="4000">
+                    <label for="chk-cut" class="font-semibold text-charcoal text-sm cursor-pointer block">Precision Cut &amp; Styling</label>
+                  </div>
+                  <span class="text-sm font-bold text-accentPink">Rs. 4,000</span>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Right Side: Real-Time Summary Output -->
+            <div class="lg:col-span-5 bg-soft-pink-gradient border border-borderPink p-6 sm:p-8 rounded-2xl flex flex-col justify-between">
+              <div>
+                <h4 class="font-luxury-serif text-lg font-bold text-charcoal border-b border-borderPink pb-3 flex items-center gap-2">
+                  <i data-lucide="sparkles" class="w-5 h-5 text-accentPink"></i>
+                  Pampering Blueprint
+                </h4>
+                
+                <!-- Selected items wrapper -->
+                <div class="mt-4 space-y-2" id="calc-selected-list">
+                  <!-- Generated dynamically in script.js -->
+                </div>
+              </div>
+
+              <div class="pt-6 border-t border-borderPink mt-6 space-y-4">
+                <div class="flex justify-between items-center">
+                  <span class="text-xs font-semibold text-mutedText uppercase tracking-wider">Treatments Selected</span>
+                  <span class="text-sm font-bold text-charcoal" id="calc-selected-count">0</span>
+                </div>
+                
+                <div class="flex justify-between items-center">
+                  <span class="text-sm font-bold text-charcoal uppercase tracking-wider">Estimated Total</span>
+                  <span class="text-xl sm:text-2xl font-black text-accentPink" id="calc-total-price">Rs. 0</span>
+                </div>
+
+                <button id="calc-whatsapp-btn" class="btn-gradient w-full text-center py-4 rounded-xl text-white font-bold uppercase tracking-wider text-xs flex items-center justify-center gap-2 shadow-md">
+                  <i data-lucide="message-circle" class="w-5 h-5"></i>
+                  Send Booking Request via WhatsApp
+                </button>
+                <p class="text-[10px] text-mutedText text-center italic mt-2 leading-relaxed">
+                  Estimates are calculated based on base length and density. Custom requirements are finalized during physical consultation.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Why Choose Us Section -->
+    <section id="why-choose" class="py-24 px-4 sm:px-6 lg:px-8 bg-primaryBg relative">
+      <div class="max-w-7xl mx-auto">
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-accentPink">Uncompromising Quality</span>
+          <h2 class="font-luxury-serif text-3xl sm:text-4xl font-bold text-charcoal mt-2">
+            Why Discerning Clients Choose Maheen's
+          </h2>
+          <div class="h-1 w-20 bg-accentPink mx-auto mt-4 rounded-full"></div>
+          <p class="text-sm text-mutedText mt-4 leading-relaxed">
+            We hold ourselves to the highest standards of luxury cosmetology, prioritizing client comfort, absolute sterilization, and pristine transformations.
+          </p>
+        </div>
+
+        <!-- Why Choose Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="why-choose-grid">
+          
+          <!-- Reason 1 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col items-start">
+            <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+              <i data-lucide="certificate" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-luxury-serif text-xl font-bold text-charcoal">Certified Beauty Experts</h3>
+            <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+              Every cosmetologist on our floor holds top-tier certifications in modern skincare, makeup, and creative hair styling, guaranteeing flawless artistry.
+            </p>
+          </div>
+
+          <!-- Reason 2 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col items-start">
+            <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+              <i data-lucide="sparkle" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-luxury-serif text-xl font-bold text-charcoal">Luxury Products</h3>
+            <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+              We never cut corners. Only authentic import brands, dermatologically approved skin formulas, and protective organic cosmetics touch your skin and hair.
+            </p>
+          </div>
+
+          <!-- Reason 3 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col items-start">
+            <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+              <i data-lucide="crown" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-luxury-serif text-xl font-bold text-charcoal">Premium Experience</h3>
+            <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+              From our plush seating, soothing acoustic backdrops, private screening areas to curated refreshments, every second feels like VIP pampering.
+            </p>
+          </div>
+
+          <!-- Reason 4 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col items-start">
+            <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+              <i data-lucide="shield-alert" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-luxury-serif text-xl font-bold text-charcoal">Hygienic Environment</h3>
+            <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+              Our safety protocols are rigorous. Complete sanitization of chairs between sessions and autoclave-sterilized combs, scissors, and make-up brushes.
+            </p>
+          </div>
+
+          <!-- Reason 5 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col items-start">
+            <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+              <i data-lucide="user-cog" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-luxury-serif text-xl font-bold text-charcoal">Personalized Service</h3>
+            <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+              We listen first. Our stylists allocate dedicated assessment phases for hair and skin texture, planning makeovers that reflect your unique persona.
+            </p>
+          </div>
+
+          <!-- Reason 6 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col items-start">
+            <div class="w-12 h-12 rounded-xl bg-secondaryBg flex items-center justify-center text-accentPink mb-6">
+              <i data-lucide="thumbs-up" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-luxury-serif text-xl font-bold text-charcoal">Customer Satisfaction</h3>
+            <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+              A highly loyal clientele of hundreds of Hyderabad's elite ladies, trusting us for their high-profile corporate, family, and wedding gatherings.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Bridal Experience Section (Showcase Cards - NO IMAGES USED) -->
+    <section id="bridal-showcase" class="py-24 px-4 sm:px-6 lg:px-8 relative bg-white overflow-hidden">
+      <!-- Decor Accent Glow -->
+      <div class="luxury-glow-2 top-10 left-[-200px] pulsing-glow"></div>
+      
+      <div class="max-w-7xl mx-auto relative z-10">
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-accentPink">The Luxury Bridal Studio</span>
+          <h2 class="font-luxury-serif text-3xl sm:text-4xl md:text-5xl font-bold text-charcoal mt-2">
+            Signature Bridal Showcases
+          </h2>
+          <div class="h-1 w-20 bg-accentPink mx-auto mt-4 rounded-full"></div>
+          <p class="text-sm text-mutedText mt-4 leading-relaxed">
+            Delve into our signature bridal suites designed for unmatched glamour, elegant setting structures, and a stress-free client preparation journey.
+          </p>
+        </div>
+
+        <!-- Showcase Grid (6 Cards, gorgeous layouts, rich vectors/icons, text details) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="showcase-grid">
+          
+          <!-- Card 1 -->
+          <div class="luxury-card rounded-3xl p-8 bg-white border-t-4 border-t-accentPink flex flex-col justify-between h-[300px]">
+            <div>
+              <div class="flex justify-between items-start">
+                <span class="text-[10px] font-bold tracking-widest text-accentPink uppercase">Elite Suite</span>
+                <i data-lucide="crown" class="w-5 h-5 text-accentPink"></i>
+              </div>
+              <h3 class="font-luxury-serif text-xl sm:text-2xl font-bold text-charcoal mt-4">Signature Bridal Package</h3>
+              <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+                A complete comprehensive transformation. High-Definition makeup, structural dupatta draping, jewelry setting, hair extension integration, and specialized glow primers.
+              </p>
+            </div>
+            <div class="text-xs font-bold text-accentPink flex items-center gap-1 mt-4">
+              Learn More <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="luxury-card rounded-3xl p-8 bg-white border-t-4 border-t-roseGold flex flex-col justify-between h-[300px]">
+            <div>
+              <div class="flex justify-between items-start">
+                <span class="text-[10px] font-bold tracking-widest text-roseGold uppercase">Hair Elite</span>
+                <i data-lucide="scissors" class="w-5 h-5 text-roseGold"></i>
+              </div>
+              <h3 class="font-luxury-serif text-xl sm:text-2xl font-bold text-charcoal mt-4">Luxury Hair Styling</h3>
+              <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+                Timeless traditional bridal hairdos, intricate French braids, floral settings, cascading soft curls, or modern high-fashion sleek structural updos.
+              </p>
+            </div>
+            <div class="text-xs font-bold text-roseGold flex items-center gap-1 mt-4">
+              Learn More <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="luxury-card rounded-3xl p-8 bg-white border-t-4 border-t-accentPink flex flex-col justify-between h-[300px]">
+            <div>
+              <div class="flex justify-between items-start">
+                <span class="text-[10px] font-bold tracking-widest text-accentPink uppercase">HD Studio</span>
+                <i data-lucide="camera" class="w-5 h-5 text-accentPink"></i>
+              </div>
+              <h3 class="font-luxury-serif text-xl sm:text-2xl font-bold text-charcoal mt-4">Premium Makeup Experience</h3>
+              <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+                Camera-ready pigments that withstand flash, sweat, and long event durations. Customized to enhance your skeletal structure, facial symmetry, and natural skin tone.
+              </p>
+            </div>
+            <div class="text-xs font-bold text-accentPink flex items-center gap-1 mt-4">
+              Learn More <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="luxury-card rounded-3xl p-8 bg-white border-t-4 border-t-roseGold flex flex-col justify-between h-[300px]">
+            <div>
+              <div class="flex justify-between items-start">
+                <span class="text-[10px] font-bold tracking-widest text-roseGold uppercase">Clinical Care</span>
+                <i data-lucide="sparkle" class="w-5 h-5 text-roseGold"></i>
+              </div>
+              <h3 class="font-luxury-serif text-xl sm:text-2xl font-bold text-charcoal mt-4">Skin Perfection Program</h3>
+              <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+                Multi-session skin prep starting 2 weeks before your wedding. Incorporates biological deep exfoliation, advanced whitening infusions, and high-hydration barrier masks.
+              </p>
+            </div>
+            <div class="text-xs font-bold text-roseGold flex items-center gap-1 mt-4">
+              Learn More <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="luxury-card rounded-3xl p-8 bg-white border-t-4 border-t-accentPink flex flex-col justify-between h-[300px]">
+            <div>
+              <div class="flex justify-between items-start">
+                <span class="text-[10px] font-bold tracking-widest text-accentPink uppercase">VIP Lounge</span>
+                <i data-lucide="gem" class="w-5 h-5 text-accentPink"></i>
+              </div>
+              <h3 class="font-luxury-serif text-xl sm:text-2xl font-bold text-charcoal mt-4">VIP Bridal Consultation</h3>
+              <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+                An intimate sit-down session with senior styler Maheen. Review your bridal lehenga colors, jewelry structures, and skin goals to model a bespoke wedding aesthetic.
+              </p>
+            </div>
+            <div class="text-xs font-bold text-accentPink flex items-center gap-1 mt-4">
+              Learn More <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="luxury-card rounded-3xl p-8 bg-white border-t-4 border-t-roseGold flex flex-col justify-between h-[300px]">
+            <div>
+              <div class="flex justify-between items-start">
+                <span class="text-[10px] font-bold tracking-widest text-roseGold uppercase">Full Glitz</span>
+                <i data-lucide="flower2" class="w-5 h-5 text-roseGold"></i>
+              </div>
+              <h3 class="font-luxury-serif text-xl sm:text-2xl font-bold text-charcoal mt-4">Complete Transformation</h3>
+              <p class="text-xs sm:text-sm text-mutedText mt-3 leading-relaxed">
+                Pampering from head to toe. Luxe gold facials, premium biological hair protein nourishment, precision wax, spa mani-pedi, and elite makeup application.
+              </p>
+            </div>
+            <div class="text-xs font-bold text-roseGold flex items-center gap-1 mt-4">
+              Learn More <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Testimonials Section -->
+    <section id="reviews" class="py-24 px-4 sm:px-6 lg:px-8 bg-primaryBg relative">
+      <div class="max-w-7xl mx-auto">
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-accentPink">Loved by Ladies in Hyderabad</span>
+          <h2 class="font-luxury-serif text-3xl sm:text-4xl font-bold text-charcoal mt-2">
+            Reviews From Our Elite Clientele
+          </h2>
+          <div class="h-1 w-20 bg-accentPink mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- Reviews Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="reviews-grid">
+          
+          <!-- Testimonial 1 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col justify-between reveal">
+            <div>
+              <!-- Stars -->
+              <div class="flex text-yellow-400 gap-1 mb-4" aria-label="5 out of 5 stars">
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              </div>
+              <p class="text-sm sm:text-base text-charcoal italic leading-relaxed">
+                "Maheen did my makeup for my wedding last March, and I have never felt more beautiful. The HD makeup was flawless, and it did not budge or melt even after 8 hours under heavy studio lighting. The dupatta setting and heavy jewelry setting were exceptionally secure. Highly recommended for any Hyderabad bride!"
+              </p>
+            </div>
+            <div class="flex items-center gap-3 mt-6 pt-6 border-t border-borderPink/50">
+              <div class="w-10 h-10 rounded-full bg-secondaryBg flex items-center justify-center text-accentPink font-bold text-sm">
+                AN
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-charcoal">Ayesha N.</h4>
+                <p class="text-xs text-mutedText">Latifabad Unit 3, Hyderabad</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col justify-between reveal">
+            <div>
+              <!-- Stars -->
+              <div class="flex text-yellow-400 gap-1 mb-4" aria-label="5 out of 5 stars">
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              </div>
+              <p class="text-sm sm:text-base text-charcoal italic leading-relaxed">
+                "I am extremely particular about my hair color. After a bad experience elsewhere, Maheen’s specialists recommended a gentle restorative balayage. The color turned out to be a stunning, warm hazelnut that completely complemented my features. Their Keratin treatment is also world-class. My hair feels incredibly soft!"
+              </p>
+            </div>
+            <div class="flex items-center gap-3 mt-6 pt-6 border-t border-borderPink/50">
+              <div class="w-10 h-10 rounded-full bg-secondaryBg flex items-center justify-center text-roseGold font-bold text-sm">
+                SK
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-charcoal">Sana K.</h4>
+                <p class="text-xs text-mutedText">Defense Plaza, Hyderabad</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col justify-between reveal">
+            <div>
+              <!-- Stars -->
+              <div class="flex text-yellow-400 gap-1 mb-4" aria-label="5 out of 5 stars">
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              </div>
+              <p class="text-sm sm:text-base text-charcoal italic leading-relaxed">
+                "The cleanest salon in town, period. Every single brush is sealed and opened right in front of you. I visit every month for their Luxury Gold Facial and Luxe Spa Mani-Pedi. The environment is extremely soothing and private. It’s like stepping into an upscale salon in London or Dubai."
+              </p>
+            </div>
+            <div class="flex items-center gap-3 mt-6 pt-6 border-t border-borderPink/50">
+              <div class="w-10 h-10 rounded-full bg-secondaryBg flex items-center justify-center text-accentPink font-bold text-sm">
+                MR
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-charcoal">Mariam R.</h4>
+                <p class="text-xs text-mutedText">Qasimabad, Hyderabad</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="luxury-card rounded-2xl p-8 bg-white text-left flex flex-col justify-between reveal">
+            <div>
+              <!-- Stars -->
+              <div class="flex text-yellow-400 gap-1 mb-4" aria-label="5 out of 5 stars">
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              </div>
+              <p class="text-sm sm:text-base text-charcoal italic leading-relaxed">
+                "I booked their custom Bridal Package for my sister, and Maheen’s parlor treated her like royalty from start to finish. The VIP consultation cleared all her doubts about skincare. On the wedding day, the entire team stayed fully focused, giving her personalized attention. She was stunning!"
+              </p>
+            </div>
+            <div class="flex items-center gap-3 mt-6 pt-6 border-t border-borderPink/50">
+              <div class="w-10 h-10 rounded-full bg-secondaryBg flex items-center justify-center text-roseGold font-bold text-sm">
+                ZA
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-charcoal">Zainab A.</h4>
+                <p class="text-xs text-mutedText">Latifabad Unit 5, Hyderabad</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Book Appointment CTA Section -->
+    <section id="book-appointment" class="py-24 px-4 sm:px-6 lg:px-8 bg-white relative">
+      <div class="max-w-4xl mx-auto text-center relative z-10 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-accentPink">Instant Reservation</span>
+        <h2 class="font-luxury-serif text-3xl sm:text-4xl md:text-5xl font-bold text-charcoal mt-2 mb-6">
+          Schedule Your Luxury Makeover
+        </h2>
+        <div class="h-1 w-20 bg-accentPink mx-auto mb-8 rounded-full"></div>
+        <p class="text-base text-mutedText max-w-2xl mx-auto mb-12 leading-relaxed">
+          Book your session today with our elite beauticians and bridal experts. Submitting the form below formats and generates a direct WhatsApp booking request for instant confirmation.
+        </p>
+
+        <!-- Quick Booking Form Container -->
+        <div class="luxury-card rounded-3xl p-6 sm:p-10 text-left border border-borderPink bg-white max-w-2xl mx-auto">
+          <form id="appointment-form" class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="book-name" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Your Name</label>
+                <input type="text" id="book-name" required placeholder="e.g. Ayesha Khan" 
+                       class="w-full px-4 py-3 bg-primaryBg border border-borderPink rounded-xl focus:outline-none focus:ring-2 focus:ring-accentPink text-sm">
+              </div>
+              <div>
+                <label for="book-phone" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Phone &amp; WhatsApp</label>
+                <input type="tel" id="book-phone" required placeholder="e.g. +92 333 1234567" 
+                       class="w-full px-4 py-3 bg-primaryBg border border-borderPink rounded-xl focus:outline-none focus:ring-2 focus:ring-accentPink text-sm">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="book-treatment" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Desired Treatment</label>
+                <select id="book-treatment" class="w-full px-4 py-3 bg-primaryBg border border-borderPink rounded-xl focus:outline-none focus:ring-2 focus:ring-accentPink text-sm">
+                  <option value="Signature Bridal Package">Signature Bridal Package (Rs. 45,000)</option>
+                  <option value="HD Bridal Makeup">HD Bridal Makeup (Rs. 45,000)</option>
+                  <option value="Standard Bridal Makeup">Standard Bridal Makeup (Rs. 35,000)</option>
+                  <option value="Classic Party Makeup">Classic Party Makeup (Rs. 8,000)</option>
+                  <option value="Hair Coloring &amp; Balayage">Hair Coloring &amp; Balayage (Rs. 15,000)</option>
+                  <option value="Keratin Treatment">Premium Keratin Treatment (Rs. 12,000)</option>
+                  <option value="Luxury Gold Facial">Luxury Gold Facial (Rs. 6,000)</option>
+                  <option value="Luxe Mani &amp; Pedi Spa">Luxe Mani &amp; Pedi Spa (Rs. 5,000)</option>
+                  <option value="Precision Haircut &amp; Styling">Precision Cut &amp; Styling (Rs. 4,000)</option>
+                </select>
+              </div>
+              <div>
+                <label for="book-date" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Preferred Date</label>
+                <input type="date" id="book-date" required
+                       class="w-full px-4 py-3 bg-primaryBg border border-borderPink rounded-xl focus:outline-none focus:ring-2 focus:ring-accentPink text-sm">
+              </div>
+            </div>
+
+            <div>
+              <label for="book-notes" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Special Notes / Requests</label>
+              <textarea id="book-notes" rows="3" placeholder="Specify any allergies, skin types, or custom themes you desire..." 
+                        class="w-full px-4 py-3 bg-primaryBg border border-borderPink rounded-xl focus:outline-none focus:ring-2 focus:ring-accentPink text-sm"></textarea>
+            </div>
+
+            <button type="submit" class="btn-gradient w-full py-4 rounded-xl text-white font-bold uppercase tracking-wider text-xs flex items-center justify-center gap-2 shadow-md cursor-pointer">
+              <i data-lucide="message-square-plus" class="w-5 h-5"></i>
+              Send Instant WhatsApp Reservation
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Contact Section -->
+    <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 bg-primaryBg relative">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+          
+          <!-- Column Left: Business Details -->
+          <div class="lg:col-span-5 flex flex-col justify-between space-y-8 reveal" id="contact-details">
+            <div class="space-y-6">
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-accentPink">Get in Touch</span>
+              <h2 class="font-luxury-serif text-3xl sm:text-4xl font-bold text-charcoal">
+                Visit Maheen's Luxury Studio
+              </h2>
+              <p class="text-sm sm:text-base text-mutedText leading-relaxed">
+                Step into a realm of unmatched elegance and high-end aesthetics. We are situated near Marhaba Sweets in the premier heart of Latifabad, Hyderabad.
+              </p>
+
+              <!-- Location and Phone detail items -->
+              <div class="space-y-6 pt-4">
+                <div class="flex items-start gap-4">
+                  <div class="w-12 h-12 rounded-xl bg-white border border-borderPink flex items-center justify-center text-accentPink shrink-0 shadow-sm">
+                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-charcoal uppercase tracking-wider">Salon Address</h4>
+                    <p class="text-sm text-mutedText mt-1 font-medium">
+                      Marhaba Sweets, House #148, Block-A, 3rd Floor, Near Marhaba Sweets, Latifabad Unit 5, Hyderabad, 71000, Pakistan
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-12 h-12 rounded-xl bg-white border border-borderPink flex items-center justify-center text-accentPink shrink-0 shadow-sm">
+                    <i data-lucide="phone-call" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-charcoal uppercase tracking-wider">Call &amp; WhatsApp Support</h4>
+                    <p class="text-sm text-mutedText mt-1 font-semibold text-charcoal">
+                      +92 333 2586077
+                    </p>
+                    <p class="text-xs text-roseGold font-medium">Available 24/7 for bridal bookings.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-12 h-12 rounded-xl bg-white border border-borderPink flex items-center justify-center text-accentPink shrink-0 shadow-sm">
+                    <i data-lucide="clock" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-charcoal uppercase tracking-wider">Salon Business Hours</h4>
+                    <p class="text-sm text-mutedText mt-1 font-medium">
+                      Tuesday – Sunday: <span class="text-charcoal font-semibold">11:00 AM – 9:00 PM</span>
+                    </p>
+                    <p class="text-xs text-red-500 font-bold uppercase tracking-wider mt-0.5">Monday Closed</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Direction Action Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 pt-6" id="contact-action-row">
+              <a href="tel:+923332586077" class="btn-gradient px-6 py-4 rounded-xl text-white font-bold tracking-wider uppercase text-xs text-center flex items-center justify-center gap-2 shadow-md">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                Call Now
+              </a>
+              <a href="https://wa.me/923332586077?text=Hello%20Maheen's%20Beauty%20Parlor,%20I%20would%20like%20to%20book%20an%20appointment." 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="btn-outline px-6 py-4 rounded-xl font-bold tracking-wider uppercase text-xs text-center flex items-center justify-center gap-2 bg-white">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                WhatsApp Consultation
+              </a>
+            </div>
+          </div>
+
+          <!-- Column Right: Custom Form & Mock Map Card -->
+          <div class="lg:col-span-7 flex flex-col space-y-8 reveal delay-200" id="contact-interactive">
+            <!-- Custom Contact Form -->
+            <div class="luxury-card rounded-3xl p-8 bg-white shadow-sm border border-borderPink">
+              <h3 class="font-luxury-serif text-2xl font-bold text-charcoal mb-2">Send an Online Inquiry</h3>
+              <p class="text-xs text-mutedText mb-6">Have custom requirements or a group booking inquiry? Type your message below to directly consult Maheen via WhatsApp.</p>
+              
+              <form id="contact-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="contact-name" class="block text-[10px] font-bold uppercase text-charcoal mb-1.5">Your Full Name</label>
+                    <input type="text" id="contact-name" required placeholder="e.g. Sana" 
+                           class="w-full px-4 py-3 bg-primaryBg border border-borderPink rounded-xl focus:outline-none focus:ring-2 focus:ring-accentPink text-sm">
+                  </div>
+                  <div>
+                    <label for="contact-phone" class="block text-[10px] font-bold uppercase text-charcoal mb-1.5">Phone Number</label>
+                    <input type="tel" id="contact-phone" required placeholder="e.g. +92 333 1234567" 
+                           class="w-full px-4 py-3 bg-primaryBg border border-borderPink rounded-xl focus:outline-none focus:ring-2 focus:ring-accentPink text-sm">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="contact-service" class="block text-[10px] font-bold uppercase text-charcoal mb-1.5">Interested Treatment</label>
+                  <select id="contact-service" class="w-full px-4 py-3 bg-primaryBg border border-borderPink rounded-xl focus:outline-none focus:ring-2 focus:ring-accentPink text-sm">
+                    <option value="Bridal Makeup Packages">Bridal Makeup Packages</option>
+                    <option value="Hair Styling &amp; Chemical Treatments">Hair Styling &amp; Color Treatments</option>
+                    <option value="Skincare &amp; Herbal Facials">Skincare &amp; Botanical Facials</option>
+                    <option value="Luxury Custom Grooming Packages">Luxe Manicure &amp; Pedicure Spa</option>
+                    <option value="General Salon Inquiry">General Salon Inquiry</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="contact-message" class="block text-[10px] font-bold uppercase text-charcoal mb-1.5">Your Message</label>
+                  <textarea id="contact-message" rows="4" required placeholder="Type your details, desired events, hair lengths, or skin issues..." 
+                            class="w-full px-4 py-3 bg-primaryBg border border-borderPink rounded-xl focus:outline-none focus:ring-2 focus:ring-accentPink text-sm"></textarea>
+                </div>
+
+                <button type="submit" class="btn-gradient w-full py-4 rounded-xl text-white font-bold uppercase tracking-wider text-xs flex items-center justify-center gap-2 cursor-pointer">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  Submit Inquiry via WhatsApp
+                </button>
+              </form>
+            </div>
+
+            <!-- Elegant Location Card (NO IMAGES, pure vectors and high-contrast styling) -->
+            <div class="luxury-card rounded-3xl p-6 bg-white border border-borderPink map-placeholder relative overflow-hidden flex flex-col sm:flex-row items-center justify-between gap-6">
+              <div class="space-y-2">
+                <span class="inline-block bg-accentPink/10 text-accentPink text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">
+                  Latifabad Unit 5
+                </span>
+                <h4 class="font-luxury-serif text-lg font-bold text-charcoal">Find Us Near Marhaba Sweets</h4>
+                <p class="text-xs text-mutedText leading-relaxed">
+                  We are conveniently situated on the 3rd Floor of House #148, Block-A, directly near the famous Marhaba Sweets crossing in Latifabad. Ample luxury parking and ladies security surveillance provided.
+                </p>
+              </div>
+              
+              <!-- Map Icon vector wrapper -->
+              <div class="w-20 h-20 rounded-2xl bg-white border border-borderPink shadow-sm flex items-center justify-center text-accentPink shrink-0">
+                <i data-lucide="navigation" class="w-10 h-10 animate-bounce"></i>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Footer -->
+    <footer class="bg-charcoal text-white pt-16 pb-8 px-4 sm:px-6 lg:px-8 relative z-10 border-t-8 border-t-roseGold">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12" id="footer-directory">
+        
+        <!-- About column -->
+        <div class="space-y-4">
+          <h3 class="font-luxury-serif text-2xl font-bold tracking-tight text-white">Maheen's</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">
+            Hyderabad's ultimate ladies luxury beauty salon and bridal makeover studio. Experience world-class styling, certified cosmetology, and premium imports for timeless results.
+          </p>
+          <div class="flex items-center space-x-4 pt-2">
+            <!-- Social Icons -->
+            <a href="https://wa.me/923332586077" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-white/10 hover:bg-accentPink text-white flex items-center justify-center transition-colors" aria-label="Facebook">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="https://wa.me/923332586077" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-white/10 hover:bg-accentPink text-white flex items-center justify-center transition-colors" aria-label="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="https://wa.me/923332586077" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-white/10 hover:bg-accentPink text-white flex items-center justify-center transition-colors" aria-label="WhatsApp">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links column -->
+        <div class="space-y-4">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-accentPink">Quick Navigation</h4>
+          <ul class="space-y-2 text-xs text-gray-400">
+            <li><a href="#hero" class="hover:text-white transition-colors">Home Page</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">About Styler Maheen</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Signature Treatments</a></li>
+            <li><a href="#planner" class="hover:text-white transition-colors">Pampering Calculator</a></li>
+            <li><a href="#why-choose" class="hover:text-white transition-colors">Salon Standards</a></li>
+            <li><a href="#bridal-showcase" class="hover:text-white transition-colors">Bridal Suites</a></li>
+          </ul>
+        </div>
+
+        <!-- Services column -->
+        <div class="space-y-4">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-accentPink">Premium Services</h4>
+          <ul class="space-y-2 text-xs text-gray-400">
+            <li><a href="#services" class="hover:text-white transition-colors">High-Definition Bridal Makeup</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Classic Glamour Party Makeup</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Keratin Protein Nourishment</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Advanced Botanical Gold Facials</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Nail Sculpting &amp; Extensions</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Precision Cuts &amp; Color</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact details column -->
+        <div class="space-y-4">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-accentPink">Have Questions?</h4>
+          <p class="text-xs text-gray-400 leading-relaxed">
+            Near Marhaba Sweets,<br />
+            House #148, Block-A, 3rd Floor,<br />
+            Latifabad Unit 5, Hyderabad,<br />
+            Pakistan
+          </p>
+          <p class="text-xs text-white font-semibold">
+            Phone/WhatsApp: +92 333 2586077
+          </p>
+          <p class="text-[10px] text-gray-400">
+            Open Tue - Sun: 11 AM - 9 PM <br />
+            <span class="text-red-400 font-bold">Monday Closed</span>
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-[11px] text-gray-500 gap-4" id="footer-copyright">
+        <p>&copy; 2026 Maheen's Beauty Parlor. All rights reserved. Designed for elite conversions.</p>
+        <div class="flex space-x-6">
+          <a href="#about" class="hover:text-white transition-colors">Terms of Service</a>
+          <a href="#about" class="hover:text-white transition-colors">Privacy Policy</a>
+          <a href="#contact" class="hover:text-white transition-colors">Support Channels</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lucide Icons initialization script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+    
+    <!-- Custom Interactive JS Script -->
+    <script src="/script.js"></script>
+  </body>
+</html>
